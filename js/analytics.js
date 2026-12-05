@@ -28,9 +28,19 @@
   document.head.appendChild(tag);
 
   function track(eventName, params) {
-    window.gtag("event", eventName, Object.assign({
-      send_to: GA_ID
-    }, params || {}));
+    const payload = params || {};
+    // Bounded, non-identifying browser-local event trail for the partner demo.
+    try {
+      const key = "smartMealLocalDemoEvents";
+      const prior = JSON.parse(localStorage.getItem(key) || "[]");
+      const safe = { event: eventName, at: new Date().toISOString() };
+      ["item_id", "item_name", "cuisine", "value", "items_count"].forEach(k => { if (payload[k] !== undefined) safe[k] = payload[k]; });
+      if (Array.isArray(payload.items)) safe.items = payload.items.map(x => ({ id: x.id, name: x.name, quantity: x.quantity }));
+      const events = Array.isArray(prior) ? prior : [];
+      events.push(safe);
+      localStorage.setItem(key, JSON.stringify(events.slice(-500)));
+    } catch (_) { /* Local event storage is optional. */ }
+    window.gtag("event", eventName, Object.assign({ send_to: GA_ID }, payload));
   }
 
   function readStored(key, fallback) {
@@ -97,7 +107,10 @@
     if (page === "menu.html") {
       const heading = document.querySelector("#meal-details h1");
       if (heading && heading.textContent.trim() !== "Meal not found") {
-        track("view_item", { item_name: itemNameFromPage() });
+        track("view_item", {
+          item_name: itemNameFromPage(),
+          item_id: new URLSearchParams(location.search).get("id") || ""
+        });
       }
     }
 
@@ -117,7 +130,8 @@
       if (addButton) {
         track("add_to_cart", {
           currency: "INR",
-          item_name: itemNameFromPage()
+          item_name: itemNameFromPage(),
+          item_id: new URLSearchParams(location.search).get("id") || ""
         });
       }
 
@@ -165,6 +179,7 @@
             currency: "INR",
             value: Number(order.subtotal) || 0,
             items_count: order.items.reduce((sum, item) => sum + (Number(item.quantity) || 0), 0),
+            items: order.items.map(item => ({ id: item.id, name: item.name, quantity: item.quantity })),
             demo_order: true
           });
           localStorage.setItem(SENT_ORDER_KEY, order.demoOrderId);
