@@ -5,7 +5,7 @@ function saveCart(x){localStorage.setItem("smartMealCart",JSON.stringify(x))}
 function eligibleOffer(cart){const d=new Date(),h=d.getHours(),day=d.getDay();let timed=null;
 if(h>=18&&h<21)timed={code:"EVENING10",percent:10,label:"Evening Hour · 10% off (6–9 PM)",cap:80};
 else if(day===0||day===6)timed={code:"MATCH15",percent:15,label:"Match-Day Mania · 15% off weekend demo picks",cap:120};
-let bundle=null;try{const b=JSON.parse(localStorage.getItem("smartMealBundle")||"null");if(b&&Array.isArray(b.ids)){const base=cart.filter(x=>b.ids.includes(Number(x.id))).reduce((s,x)=>s+Number(x.price)*Number(x.quantity),0);if(base>0)bundle={code:"BUNDLE8",percent:8,label:"Three-meal bundle · 8% off selected meals",amount:Math.min(Math.round(base*.08),100)}}}catch(_){}
+let bundle=null;try{const b=JSON.parse(localStorage.getItem("smartMealBundle")||"null");if(b&&Array.isArray(b.ids)&&b.ids.length===3&&b.ids.every(id=>cart.some(x=>Number(x.id)===Number(id)))){const base=cart.filter(x=>b.ids.includes(Number(x.id))).reduce((s,x)=>s+Number(x.price),0);if(base>0)bundle={code:"BUNDLE8",percent:8,label:"Three-meal bundle · 8% off selected meals",amount:Math.min(Math.round(base*.08),100)}}}catch(_){}
 const total=cart.reduce((s,x)=>s+Number(x.price)*Number(x.quantity),0),timeAmount=timed?Math.min(Math.round(total*timed.percent/100),timed.cap):0;
 if(bundle&&bundle.amount>=timeAmount)return bundle;if(timed)return Object.assign({},timed,{amount:timeAmount});return null}
 function render(){const cart=cartData();itemsBox.replaceChildren();summaryBox.replaceChildren();
