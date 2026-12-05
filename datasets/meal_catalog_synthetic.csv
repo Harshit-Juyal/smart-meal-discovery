@@ -1,0 +1,9 @@
+meal_id,restaurant,meal,cuisine,diet,price_inr,illustrative_delivery_minutes,description,image_path,data_classification
+"1","The Green Kitchen","Paneer Tikka Bowl","Indian","Vegetarian","189","25","Grilled paneer, fresh vegetables and aromatic rice.","assets/images/paneer-bowl.jpg","SYNTHETIC"
+"2","The Green Kitchen","Chickpea Power Bowl","Indian","Vegan","149","20","A hearty chickpea bowl with fresh herbs and spices.","assets/images/chickpea-bowl.jpg","SYNTHETIC"
+"3","Wok & Wonder","Veg Hakka Noodles","Chinese","Vegan","179","30","Stir-fried noodles with colourful seasonal vegetables.","assets/images/hakka-noodles.jpg","SYNTHETIC"
+"4","Wok & Wonder","Chilli Chicken Bowl","Chinese","Non-vegetarian","269","35","A savoury chicken bowl with peppers and steamed rice.","assets/images/chilli-chicken.jpg","SYNTHETIC"
+"5","Little Italy","Margherita Pizza","Italian","Vegetarian","249","40","Classic tomato, mozzarella and fragrant basil.","assets/images/margherita-pizza.jpg","SYNTHETIC"
+"6","Little Italy","Roasted Vegetable Pasta","Italian","Vegetarian","299","30","Pasta tossed with roasted vegetables and herbs.","assets/images/vegetable-pasta.jpg","SYNTHETIC"
+"7","Taco Trail","Bean & Avocado Tacos","Mexican","Vegan","199","25","Seasoned beans, avocado and crisp garden vegetables.","assets/images/bean-tacos.jpg","SYNTHETIC"
+"8","Taco Trail","Grilled Chicken Tacos","Mexican","Non-vegetarian","279","35","Grilled chicken with fresh salsa and lime.","assets/images/chicken-tacos.jpg","SYNTHETIC"
