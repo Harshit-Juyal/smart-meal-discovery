@@ -1,7 +1,7 @@
 /* Stage 3 — local, transparent bundle builder. All prices/offers are fictional. */
 (function () {
 "use strict";
-const form=document.getElementById("bundle-form"); if(!form||!Array.isArray(window.meals))return;
+const form=document.getElementById("bundle-form"); if(!form||typeof meals==="undefined"||!Array.isArray(meals))return;
 const selects=["bundle-meal-1","bundle-meal-2","bundle-meal-3"].map(id=>document.getElementById(id));
 const output=document.getElementById("bundle-output"),status=document.getElementById("bundle-status");
 const money=n=>"₹"+Math.round(n).toLocaleString("en-IN");
