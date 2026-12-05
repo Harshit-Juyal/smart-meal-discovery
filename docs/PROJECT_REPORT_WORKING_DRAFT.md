@@ -20,7 +20,7 @@ Food discovery can involve many competing choices. The prototype explores whethe
 - **Order Confirmation:** Display locally generated demo order details and an explicit no-payment/no-delivery notice.
 - **Analytics Dashboard:** Separate hosted page with GA4 CSV import, manual actual Instagram Insights and synthetic order analytics.
 
-The current source file `data.js` lists eight fictional meals from four fictional restaurant names. These are not real partner restaurants.
+The current source file `data.js` lists 60 fictional meals from four fictional restaurant names. These are not real partner restaurants.
 
 ## 3. Business model and pricing strategy
 
@@ -40,7 +40,7 @@ Use actual GA4 exports to report event counts, users, sessions and trends for an
 
 ## 6. Dataset and dashboard
 
-- **Meal catalogue:** 8 synthetic meal rows in `datasets/meal_catalog_synthetic.csv`, extracted from `data.js`.
+- **Meal catalogue:** 60 synthetic meal rows in `datasets/meal_catalog_synthetic.csv`, extracted from `data.js`.
 - **Simulated orders:** 60 deterministic fictional orders in `datasets/sales_orders_synthetic.csv`.
 - **Website analytics:** Actual GA4 export, pending.
 - **Instagram analytics:** Actual account Insights, pending.
@@ -80,3 +80,7 @@ See `docs/AI_REFLECTION_AND_PROMPT_LOG.md` for actual visible prompts, AI output
 4. Meta. (n.d.). *Instagram Help Center*. https://help.instagram.com/
 
 **Important:** All academic findings and references must be checked against the final actual exports before submission.
+
+## V2 update — 6 December 2026
+
+The site now uses a premium charcoal-and-champagne responsive design, a 60-item fictional catalogue, illustrative externally hosted cuisine photography, search, favorites stored in the browser, recommendation packs (budget, protein, quick, Sunday), a rule-based meal calculator with transparent simulated AI-style explanations, and a fictional coupon savings calculator. Additional interaction event names include `meal_search`, `recommendation_select`, `favorite_add`, `calculator_use`, and `coupon_apply`. These events are implemented but not yet verified in GA4 Realtime. The dashboard's historical GA4 and Instagram fields still require actual exports; no metrics are invented.
