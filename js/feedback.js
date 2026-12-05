@@ -1,0 +1,10 @@
+/* Local-only feedback. Nothing is transmitted to a server or analytics provider. */
+(function(){
+"use strict";
+const KEY="smdDemoFeedback",form=document.getElementById("demo-feedback-form"),status=document.getElementById("feedback-status"),history=document.getElementById("feedback-history");
+function read(){try{const x=JSON.parse(localStorage.getItem(KEY)||"[]");return Array.isArray(x)?x:[]}catch(_){return[]}}
+function safe(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function render(){const items=read();history.innerHTML=items.length?items.slice().reverse().map(x=>'<article class="feedback-entry"><div><strong>'+safe(x.area)+'</strong><span>'+safe(x.rating)+'/5 · '+safe(new Date(x.savedAt).toLocaleString())+'</span></div><p>'+safe(x.comment||"No written comment.")+'</p></article>').join(""):'<p class="v2-small">No feedback saved on this device.</p>'}
+form.addEventListener("submit",e=>{e.preventDefault();if(!form.reportValidity())return;const items=read();items.push({rating:Number(document.getElementById("feedback-rating").value),area:document.getElementById("feedback-area").value,comment:document.getElementById("feedback-comment").value.trim(),savedAt:new Date().toISOString()});try{localStorage.setItem(KEY,JSON.stringify(items.slice(-20)));form.reset();status.textContent="Feedback saved in this browser only. It has not been sent to anyone.";render()}catch(_){status.textContent="This browser could not save feedback. Check its local storage settings."}});
+document.getElementById("clear-feedback").addEventListener("click",()=>{if(!confirm("Clear all feedback saved by this page in this browser?"))return;localStorage.removeItem(KEY);status.textContent="Local feedback entries cleared.";render()});render();
+})();
