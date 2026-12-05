@@ -107,7 +107,10 @@
     if (page === "menu.html") {
       const heading = document.querySelector("#meal-details h1");
       if (heading && heading.textContent.trim() !== "Meal not found") {
-        track("view_item", { item_name: itemNameFromPage() });
+        track("view_item", {
+          item_name: itemNameFromPage(),
+          item_id: new URLSearchParams(location.search).get("id") || ""
+        });
       }
     }
 
