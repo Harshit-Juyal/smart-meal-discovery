@@ -28,9 +28,19 @@
   document.head.appendChild(tag);
 
   function track(eventName, params) {
-    window.gtag("event", eventName, Object.assign({
-      send_to: GA_ID
-    }, params || {}));
+    const payload = params || {};
+    // Bounded, non-identifying browser-local event trail for the partner demo.
+    try {
+      const key = "smartMealLocalDemoEvents";
+      const prior = JSON.parse(localStorage.getItem(key) || "[]");
+      const safe = { event: eventName, at: new Date().toISOString() };
+      ["item_id", "item_name", "cuisine", "value", "items_count"].forEach(k => { if (payload[k] !== undefined) safe[k] = payload[k]; });
+      if (Array.isArray(payload.items)) safe.items = payload.items.map(x => ({ id: x.id, name: x.name, quantity: x.quantity }));
+      const events = Array.isArray(prior) ? prior : [];
+      events.push(safe);
+      localStorage.setItem(key, JSON.stringify(events.slice(-500)));
+    } catch (_) { /* Local event storage is optional. */ }
+    window.gtag("event", eventName, Object.assign({ send_to: GA_ID }, payload));
   }
 
   function readStored(key, fallback) {
