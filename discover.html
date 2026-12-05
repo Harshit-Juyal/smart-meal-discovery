@@ -1,127 +1,17 @@
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Discover meals by budget, cuisine, dietary preference and estimated delivery time.">
-  <title>Discover Meals | Smart Meal Discovery</title>
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-  <header class="site-header">
-    <nav class="nav-container" aria-label="Main navigation">
-      <a class="logo" href="index.html">smart<span>meal</span>.</a>
-      <div class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="discover.html" aria-current="page">Discover Meals</a>
-        <a href="cart.html">Your Cart</a>
-      </div>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero container">
-      <p class="eyebrow">YOUR TASTE, YOUR RULES</p>
-      <h1>Find food that fits your life.</h1>
-      <p>
-        Set your preferences and explore meal options selected around
-        your budget, cravings and lifestyle.
-      </p>
-    </section>
-
-    <section class="section container" aria-labelledby="filters-heading">
-      <h2 id="filters-heading">Make it your kind of meal</h2>
-      <p>Adjust your preferences to narrow down the options.</p>
-
-      <form id="discovery-form" class="filter-panel">
-        <div class="form-field">
-          <label for="budget">Maximum budget</label>
-          <select id="budget" name="budget">
-            <option value="150">Up to ₹150</option>
-            <option value="300" selected>Up to ₹300</option>
-            <option value="500">Up to ₹500</option>
-            <option value="1000">Up to ₹1,000</option>
-          </select>
-        </div>
-
-        <div class="form-field">
-          <label for="cuisine">Cuisine</label>
-          <select id="cuisine" name="cuisine">
-            <option value="all">Any cuisine</option>
-            <option value="Indian">Indian</option>
-            <option value="Chinese">Chinese</option>
-            <option value="Italian">Italian</option>
-            <option value="Mexican">Mexican</option>
-          </select>
-        </div>
-
-        <div class="form-field">
-          <label for="diet">Dietary preference</label>
-          <select id="diet" name="diet">
-            <option value="all">Any preference</option>
-            <option value="Vegetarian">Vegetarian</option>
-            <option value="Non-vegetarian">Non-vegetarian</option>
-            <option value="Vegan">Vegan</option>
-          </select>
-        </div>
-
-        <div class="form-field">
-          <label for="delivery">Maximum delivery time</label>
-          <select id="delivery" name="delivery">
-            <option value="20">Within 20 minutes</option>
-            <option value="30" selected>Within 30 minutes</option>
-            <option value="45">Within 45 minutes</option>
-            <option value="60">Within 60 minutes</option>
-          </select>
-        </div>
-
-        <div>
-          <button class="button" type="submit">Find My Meal &rarr;</button>
-          <button class="button button-accent" type="reset">Reset Filters</button>
-        </div>
-      </form>
-    </section>
-
-    <section class="section container" aria-labelledby="results-heading">
-      <p class="eyebrow">CURATED FOR YOUR CRAVINGS</p>
-      <h2 id="results-heading">Explore your matches</h2>
-
-      <p id="results-summary" aria-live="polite">
-        Your matching meal options will appear here.
-      </p>
-
-      <div id="restaurant-results" class="restaurant-grid">
-        <article class="card">
-          <h3>Your next meal awaits</h3>
-          <p>
-            Apply your preferences to explore our illustrative
-            restaurant and meal collection.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section container">
-      <div class="notice">
-        <strong>Educational prototype:</strong> This website is independent
-        and is not affiliated with or endorsed by Zomato. Restaurant listings,
-        prices and delivery estimates are illustrative. No real orders
-        or payments are processed.
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <p>Smart Meal Discovery · An educational prototype for KPI analysis.</p>
-    </div>
-
-  </footer>
-
-  <script src="js/analytics.js"></script>
-  <script src="js/data.js"></script>
-  <script src="js/discovery.js"></script>
-</body>
-</html>
-
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Explore 60 fictional meals, use smart meal calculator and recommendation packs."><title>Explore Meals | Smart Meal Discovery</title><link rel="stylesheet" href="css/v2.css"></head><body>
+<header class="site-header"><nav class="nav-container" aria-label="Main navigation"><a class="logo" href="index.html">smart<span>meal</span>.</a><div class="nav-links"><a href="index.html">Home</a><a href="discover.html" aria-current="page">Explore 60 Meals</a><a href="cart.html">Demo Cart</a><a href="dashboard.html">Analytics</a></div></nav></header>
+<main><section class="hero container"><p class="eyebrow">A WORLD OF FLAVOURS · FICTIONAL MENU</p><h1>What are you craving today?</h1><p>Sixty beautifully illustrated demo meals. Choose a recommendation pack, filter by your preferences, or let our rule-based smart tools guide your selection.</p><div class="v2-packs" aria-label="Recommendation packs"><button class="v2-pack" type="button" data-pack="all" aria-pressed="true">All meals</button><button class="v2-pack" type="button" data-pack="budget" aria-pressed="false">₹ Budget Saver</button><button class="v2-pack" type="button" data-pack="protein" aria-pressed="false">♨ Protein Picks</button><button class="v2-pack" type="button" data-pack="quick" aria-pressed="false">◷ Quick Bites</button><button class="v2-pack" type="button" data-pack="sunday" aria-pressed="false">☀ Sunday Specials</button><button class="v2-pack" type="button" data-pack="favorites" aria-pressed="false">♡ Favorites</button></div></section>
+<section class="section container"><p class="eyebrow">REFINE YOUR DISCOVERY</p><h2>Find your perfect match.</h2><form id="discovery-form" class="filter-panel">
+<div class="form-field"><label for="budget">Budget per meal</label><select id="budget"><option value="150">Up to ₹150</option><option value="300">Up to ₹300</option><option value="500">Up to ₹500</option><option value="1000" selected>Up to ₹1,000</option></select></div>
+<div class="form-field"><label for="cuisine">Cuisine</label><select id="cuisine"><option value="all">All cuisines</option><option>Indian</option><option>Chinese</option><option>Italian</option><option>Mexican</option><option>South Indian</option><option>Cafe &amp; Healthy</option></select></div>
+<div class="form-field"><label for="diet">Dietary choice</label><select id="diet"><option value="all">Any preference</option><option>Vegetarian</option><option>Vegan</option><option>Non-vegetarian</option></select></div>
+<div class="form-field"><label for="delivery">Illustrative delivery estimate</label><select id="delivery"><option value="20">Within 20 min</option><option value="30">Within 30 min</option><option value="45">Within 45 min</option><option value="60" selected>Within 60 min</option></select></div>
+<div><button class="button" type="submit">Find my meals →</button> <button class="button button-accent" type="reset">Reset</button></div></form>
+<div class="v2-search form-field"><label for="meal-search">Search the fictional menu</label><input id="meal-search" class="smart-input" type="search" placeholder="Try biryani, pizza, paneer, dosa..."></div></section>
+<section class="section container"><p class="eyebrow">SMART TOOLS · RULE-BASED DEMO</p><h2>Your personal meal studio.</h2><div class="v2-tools">
+<form class="v2-tool" id="meal-calculator"><h3>✦ Smart Meal Calculator</h3><p class="v2-small">Budget-aware suggestions with a transparent explanation. No trained AI model is claimed.</p><div class="v2-tool-grid"><div class="form-field"><label for="calc-budget">Total budget (₹)</label><input type="number" id="calc-budget" min="50" max="10000" value="600" required></div><div class="form-field"><label for="calc-people">People</label><input type="number" id="calc-people" min="1" max="20" value="2" required></div><div class="form-field"><label for="calc-diet">Diet</label><select id="calc-diet"><option value="all">Any</option><option>Vegetarian</option><option>Vegan</option><option>Non-vegetarian</option></select></div></div><button class="button" type="submit">Get smart matches →</button><div class="v2-result" id="calc-output" aria-live="polite">Enter your budget and group size to see suggested meals.</div></form>
+<form class="v2-tool" id="offer-calc"><h3>✧ Offer &amp; Savings Studio</h3><p class="v2-small">Preview illustrative discounts. Codes are not redeemable for real purchases.</p><div class="v2-tool-grid"><div class="form-field"><label for="offer-amount">Demo cart amount (₹)</label><input type="number" id="offer-amount" min="1" max="10000" value="650" required></div><div class="form-field"><label for="offer-code">Demo offer code</label><select id="offer-code"><option value="SMART10">SMART10 · 10% up to ₹80</option><option value="SUNDAY15">SUNDAY15 · 15% up to ₹120</option></select></div></div><button class="button" type="submit">Calculate savings →</button><div class="v2-result" id="offer-output" aria-live="polite">Choose an offer to preview fictional savings.</div></form>
+</div></section>
+<section class="section container" aria-labelledby="results-heading"><p class="eyebrow">CURATED FOR YOUR CRAVINGS</p><h2 id="results-heading">Explore the collection.</h2><p id="results-summary" aria-live="polite"></p><div id="restaurant-results" class="restaurant-grid"></div></section>
+<section class="section container"><div class="notice"><strong>Educational prototype:</strong> Every restaurant, menu price, estimated delivery time, offer and order is fictional. Photos are illustrative stock imagery and may not represent the named dish. No real transactions or delivery.</div></section></main><footer class="site-footer"><div class="container">Smart Meal Discovery · Independent educational prototype</div></footer>
+<script src="js/analytics.js"></script><script src="js/data.js"></script><script src="js/discovery.js"></script><script>const pack=new URLSearchParams(location.search).get("pack");if(pack){const b=document.querySelector('[data-pack="'+pack+'"]');if(b)b.click()}</script></body></html>
