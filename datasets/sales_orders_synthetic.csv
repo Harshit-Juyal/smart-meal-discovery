@@ -1,0 +1,61 @@
+order_id,date,restaurant,cuisine,meal,quantity,unit_price_inr,simulated_revenue_inr,source
+SIM-001,2026-12-01,Fictional Kitchen 1,North Indian,Thali,1,99,99,SYNTHETIC
+SIM-002,2026-12-02,Fictional Kitchen 2,South Indian,Dosa,2,144,288,SYNTHETIC
+SIM-003,2026-12-03,Fictional Kitchen 3,Chinese,Noodles,3,189,567,SYNTHETIC
+SIM-004,2026-12-04,Fictional Kitchen 4,Italian,Pasta,1,234,234,SYNTHETIC
+SIM-005,2026-12-05,Fictional Kitchen 5,Healthy,Salad,2,239,478,SYNTHETIC
+SIM-006,2026-12-06,Fictional Kitchen 6,Street Food,Chaat,3,284,852,SYNTHETIC
+SIM-007,2026-12-01,Fictional Kitchen 7,North Indian,Thali,1,119,119,SYNTHETIC
+SIM-008,2026-12-02,Fictional Kitchen 8,South Indian,Dosa,2,164,328,SYNTHETIC
+SIM-009,2026-12-03,Fictional Kitchen 1,Chinese,Noodles,3,169,507,SYNTHETIC
+SIM-010,2026-12-04,Fictional Kitchen 2,Italian,Pasta,1,214,214,SYNTHETIC
+SIM-011,2026-12-05,Fictional Kitchen 3,Healthy,Salad,2,259,518,SYNTHETIC
+SIM-012,2026-12-06,Fictional Kitchen 4,Street Food,Chaat,3,304,912,SYNTHETIC
+SIM-013,2026-12-01,Fictional Kitchen 5,North Indian,Thali,1,99,99,SYNTHETIC
+SIM-014,2026-12-02,Fictional Kitchen 6,South Indian,Dosa,2,144,288,SYNTHETIC
+SIM-015,2026-12-03,Fictional Kitchen 7,Chinese,Noodles,3,189,567,SYNTHETIC
+SIM-016,2026-12-04,Fictional Kitchen 8,Italian,Pasta,1,234,234,SYNTHETIC
+SIM-017,2026-12-05,Fictional Kitchen 1,Healthy,Salad,2,239,478,SYNTHETIC
+SIM-018,2026-12-06,Fictional Kitchen 2,Street Food,Chaat,3,284,852,SYNTHETIC
+SIM-019,2026-12-01,Fictional Kitchen 3,North Indian,Thali,1,119,119,SYNTHETIC
+SIM-020,2026-12-02,Fictional Kitchen 4,South Indian,Dosa,2,164,328,SYNTHETIC
+SIM-021,2026-12-03,Fictional Kitchen 5,Chinese,Noodles,3,169,507,SYNTHETIC
+SIM-022,2026-12-04,Fictional Kitchen 6,Italian,Pasta,1,214,214,SYNTHETIC
+SIM-023,2026-12-05,Fictional Kitchen 7,Healthy,Salad,2,259,518,SYNTHETIC
+SIM-024,2026-12-06,Fictional Kitchen 8,Street Food,Chaat,3,304,912,SYNTHETIC
+SIM-025,2026-12-01,Fictional Kitchen 1,North Indian,Thali,1,99,99,SYNTHETIC
+SIM-026,2026-12-02,Fictional Kitchen 2,South Indian,Dosa,2,144,288,SYNTHETIC
+SIM-027,2026-12-03,Fictional Kitchen 3,Chinese,Noodles,3,189,567,SYNTHETIC
+SIM-028,2026-12-04,Fictional Kitchen 4,Italian,Pasta,1,234,234,SYNTHETIC
+SIM-029,2026-12-05,Fictional Kitchen 5,Healthy,Salad,2,239,478,SYNTHETIC
+SIM-030,2026-12-06,Fictional Kitchen 6,Street Food,Chaat,3,284,852,SYNTHETIC
+SIM-031,2026-12-01,Fictional Kitchen 7,North Indian,Thali,1,119,119,SYNTHETIC
+SIM-032,2026-12-02,Fictional Kitchen 8,South Indian,Dosa,2,164,328,SYNTHETIC
+SIM-033,2026-12-03,Fictional Kitchen 1,Chinese,Noodles,3,169,507,SYNTHETIC
+SIM-034,2026-12-04,Fictional Kitchen 2,Italian,Pasta,1,214,214,SYNTHETIC
+SIM-035,2026-12-05,Fictional Kitchen 3,Healthy,Salad,2,259,518,SYNTHETIC
+SIM-036,2026-12-06,Fictional Kitchen 4,Street Food,Chaat,3,304,912,SYNTHETIC
+SIM-037,2026-12-01,Fictional Kitchen 5,North Indian,Thali,1,99,99,SYNTHETIC
+SIM-038,2026-12-02,Fictional Kitchen 6,South Indian,Dosa,2,144,288,SYNTHETIC
+SIM-039,2026-12-03,Fictional Kitchen 7,Chinese,Noodles,3,189,567,SYNTHETIC
+SIM-040,2026-12-04,Fictional Kitchen 8,Italian,Pasta,1,234,234,SYNTHETIC
+SIM-041,2026-12-05,Fictional Kitchen 1,Healthy,Salad,2,239,478,SYNTHETIC
+SIM-042,2026-12-06,Fictional Kitchen 2,Street Food,Chaat,3,284,852,SYNTHETIC
+SIM-043,2026-12-01,Fictional Kitchen 3,North Indian,Thali,1,119,119,SYNTHETIC
+SIM-044,2026-12-02,Fictional Kitchen 4,South Indian,Dosa,2,164,328,SYNTHETIC
+SIM-045,2026-12-03,Fictional Kitchen 5,Chinese,Noodles,3,169,507,SYNTHETIC
+SIM-046,2026-12-04,Fictional Kitchen 6,Italian,Pasta,1,214,214,SYNTHETIC
+SIM-047,2026-12-05,Fictional Kitchen 7,Healthy,Salad,2,259,518,SYNTHETIC
+SIM-048,2026-12-06,Fictional Kitchen 8,Street Food,Chaat,3,304,912,SYNTHETIC
+SIM-049,2026-12-01,Fictional Kitchen 1,North Indian,Thali,1,99,99,SYNTHETIC
+SIM-050,2026-12-02,Fictional Kitchen 2,South Indian,Dosa,2,144,288,SYNTHETIC
+SIM-051,2026-12-03,Fictional Kitchen 3,Chinese,Noodles,3,189,567,SYNTHETIC
+SIM-052,2026-12-04,Fictional Kitchen 4,Italian,Pasta,1,234,234,SYNTHETIC
+SIM-053,2026-12-05,Fictional Kitchen 5,Healthy,Salad,2,239,478,SYNTHETIC
+SIM-054,2026-12-06,Fictional Kitchen 6,Street Food,Chaat,3,284,852,SYNTHETIC
+SIM-055,2026-12-01,Fictional Kitchen 7,North Indian,Thali,1,119,119,SYNTHETIC
+SIM-056,2026-12-02,Fictional Kitchen 8,South Indian,Dosa,2,164,328,SYNTHETIC
+SIM-057,2026-12-03,Fictional Kitchen 1,Chinese,Noodles,3,169,507,SYNTHETIC
+SIM-058,2026-12-04,Fictional Kitchen 2,Italian,Pasta,1,214,214,SYNTHETIC
+SIM-059,2026-12-05,Fictional Kitchen 3,Healthy,Salad,2,259,518,SYNTHETIC
+SIM-060,2026-12-06,Fictional Kitchen 4,Street Food,Chaat,3,304,912,SYNTHETIC
