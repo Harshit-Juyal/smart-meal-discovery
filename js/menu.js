@@ -21,7 +21,7 @@ function renderMeal(meal) {
   }
 
   mealDetails.innerHTML = `
-    <p class="eyebrow">${meal.cuisine} · ${meal.diet}</p>
+    <div class="v2-meal-hero"><img src="${meal.image}" alt="${meal.imageAlt}" onerror="this.style.display=\'none\'"><div><p class="eyebrow">${meal.cuisine} · ${meal.diet}</p>
     <h1>${meal.name}</h1>
     <p>${meal.description}</p>
 
@@ -38,7 +38,7 @@ function renderMeal(meal) {
       <p id="cart-message" aria-live="polite"></p>
     </div>
 
-    <p><a href="discover.html">← Back to Discover Meals</a></p>
+    <p class="v2-disclaimer">Fictional restaurant and price. Photo is illustrative and may not depict the exact dish.</p><p><a class="v2-link" href="discover.html">← Back to Discover Meals</a></p></div></div>
   `;
 
   document.getElementById("add-to-cart").addEventListener("click", () => {
