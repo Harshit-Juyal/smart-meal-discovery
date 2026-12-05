@@ -1,4 +1,4 @@
-/* Fictional 60-meal catalogue. Images are illustrative, not guaranteed exact meal photos. */
+/* Existing 60-meal fictional catalogue. Unknown nutrition, ingredient, allergen, portion and spice attributes are explicitly null until verified. Images are illustrative. */
 const meals = [
   {
     "id": 1,
@@ -12,7 +12,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Indian cuisine",
     "badge": "Chef's pick",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 2,
@@ -26,7 +38,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Indian cuisine",
     "badge": "Popular",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 9,
@@ -40,7 +64,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Indian cuisine",
     "badge": "Sunday special",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 10,
@@ -54,7 +90,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Indian cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 11,
@@ -68,7 +116,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Indian cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 12,
@@ -82,7 +142,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Indian cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 13,
@@ -96,7 +168,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Indian cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 14,
@@ -110,7 +194,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Indian cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 15,
@@ -124,7 +220,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Indian cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 16,
@@ -138,7 +246,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Indian cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 3,
@@ -152,7 +272,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Chinese cuisine",
     "badge": "Chef's pick",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 4,
@@ -166,7 +298,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Chinese cuisine",
     "badge": "Popular",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 17,
@@ -180,7 +324,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Chinese cuisine",
     "badge": "Sunday special",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 18,
@@ -194,7 +350,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Chinese cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 19,
@@ -208,7 +376,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Chinese cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 20,
@@ -222,7 +402,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Chinese cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 21,
@@ -236,7 +428,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Chinese cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 22,
@@ -250,7 +454,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Chinese cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 23,
@@ -264,7 +480,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Chinese cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 24,
@@ -278,7 +506,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Chinese cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 5,
@@ -292,7 +532,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Italian cuisine",
     "badge": "Chef's pick",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 6,
@@ -306,7 +558,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Italian cuisine",
     "badge": "Popular",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 25,
@@ -320,7 +584,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Italian cuisine",
     "badge": "Sunday special",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 26,
@@ -334,7 +610,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Italian cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 27,
@@ -348,7 +636,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Italian cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 28,
@@ -362,7 +662,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Italian cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 29,
@@ -376,7 +688,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Italian cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 30,
@@ -390,7 +714,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Italian cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 31,
@@ -404,7 +740,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Italian cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 32,
@@ -418,7 +766,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Italian cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 7,
@@ -432,7 +792,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Mexican cuisine",
     "badge": "Chef's pick",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 8,
@@ -446,7 +818,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Mexican cuisine",
     "badge": "Popular",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 33,
@@ -460,7 +844,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Mexican cuisine",
     "badge": "Sunday special",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 34,
@@ -474,7 +870,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Mexican cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 35,
@@ -488,7 +896,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Mexican cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 36,
@@ -502,7 +922,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Mexican cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 37,
@@ -516,7 +948,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Mexican cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 38,
@@ -530,7 +974,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Mexican cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 39,
@@ -544,7 +1000,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Mexican cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 40,
@@ -558,7 +1026,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Mexican cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 41,
@@ -572,7 +1052,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for South Indian cuisine",
     "badge": "Chef's pick",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 42,
@@ -586,7 +1078,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for South Indian cuisine",
     "badge": "Popular",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 43,
@@ -600,7 +1104,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for South Indian cuisine",
     "badge": "Sunday special",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 44,
@@ -614,7 +1130,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for South Indian cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 45,
@@ -628,7 +1156,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for South Indian cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 46,
@@ -642,7 +1182,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for South Indian cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 47,
@@ -656,7 +1208,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for South Indian cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 48,
@@ -670,7 +1234,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for South Indian cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 49,
@@ -684,7 +1260,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for South Indian cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 50,
@@ -698,7 +1286,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for South Indian cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 51,
@@ -712,7 +1312,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Cafe & Healthy cuisine",
     "badge": "Chef's pick",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 52,
@@ -726,7 +1338,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Cafe & Healthy cuisine",
     "badge": "Popular",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 53,
@@ -740,7 +1364,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Cafe & Healthy cuisine",
     "badge": "Sunday special",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 54,
@@ -754,7 +1390,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Cafe & Healthy cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 55,
@@ -768,7 +1416,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Cafe & Healthy cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 56,
@@ -782,7 +1442,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Cafe & Healthy cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 57,
@@ -796,7 +1468,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Cafe & Healthy cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 58,
@@ -810,7 +1494,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Cafe & Healthy cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 59,
@@ -824,7 +1520,19 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Cafe & Healthy cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   },
   {
     "id": 60,
@@ -838,6 +1546,18 @@ const meals = [
     "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80",
     "imageAlt": "Illustrative food photography for Cafe & Healthy cuisine",
     "badge": "",
-    "originalPrice": 0
+    "originalPrice": 0,
+    "nutrition": {
+      "calories": null,
+      "proteinGrams": null,
+      "carbsGrams": null,
+      "fatGrams": null,
+      "fibreGrams": null,
+      "sodiumMg": null
+    },
+    "ingredients": null,
+    "allergens": null,
+    "portionGrams": null,
+    "spiceLevel": null
   }
 ];
