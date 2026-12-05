@@ -6,7 +6,7 @@
 
 | Dataset | Classification | Origin | Use | Limitations |
 |---|---|---|---|---|
-| `datasets/meal_catalog_synthetic.csv` | Synthetic / fictional | Extracted from the project's existing `data.js` | Website content, menu filtering, price/diet comparison | 8 invented meals and 4 invented restaurant brands; delivery times and prices are illustrative |
+| `datasets/meal_catalog_synthetic.csv` | Synthetic / fictional | Extracted from the project's existing `data.js` | Website content, menu filtering, price/diet comparison | 60 invented meals and 6 invented restaurant brands; delivery times and prices are illustrative |
 | `datasets/sales_orders_synthetic.csv` | Synthetic / fictional | Deterministic 60-row scenario generated for `dashboard.html` | Simulated order revenue, average order value, cuisine mix | No real customers, orders, payments, or sales |
 | GA4 event export | Actual, when supplied | GA4 property for Smart Meal Discovery, measurement ID `G-DCXP2SM785` | Website usage and funnel activity | Not yet exported into project; browser blocking, sampling/reporting differences, and small sample sizes |
 | Instagram Insights | Actual, when supplied | Public Instagram business account `@smartmeal.discover` | Reach and engagement reporting | Not yet provided; requires account access and dated screenshot/export |
@@ -62,3 +62,7 @@ The user supplied screenshots of GA4 Realtime showing `page_view`, `site_page_lo
 ## 6. Data ethics and boundaries
 
 The restaurant names are fictional and must not be represented as real participating businesses. Prices, menus, delivery times, synthetic sales, and projected business economics must be clearly labelled. Do not send customer names, emails, or payment details to GA4. Website visitors may use tracking blockers. No actual payments, restaurant fulfilment, or delivery occur in the prototype.
+
+## V2 update — 6 December 2026
+
+The site now uses a premium charcoal-and-champagne responsive design, a 60-item fictional catalogue, illustrative externally hosted cuisine photography, search, favorites stored in the browser, recommendation packs (budget, protein, quick, Sunday), a rule-based meal calculator with transparent simulated AI-style explanations, and a fictional coupon savings calculator. Additional interaction event names include `meal_search`, `recommendation_select`, `favorite_add`, `calculator_use`, and `coupon_apply`. These events are implemented but not yet verified in GA4 Realtime. The dashboard's historical GA4 and Instagram fields still require actual exports; no metrics are invented.
