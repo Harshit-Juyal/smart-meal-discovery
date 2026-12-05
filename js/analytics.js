@@ -127,7 +127,8 @@
       if (addButton) {
         track("add_to_cart", {
           currency: "INR",
-          item_name: itemNameFromPage()
+          item_name: itemNameFromPage(),
+          item_id: new URLSearchParams(location.search).get("id") || ""
         });
       }
 
@@ -175,6 +176,7 @@
             currency: "INR",
             value: Number(order.subtotal) || 0,
             items_count: order.items.reduce((sum, item) => sum + (Number(item.quantity) || 0), 0),
+            items: order.items.map(item => ({ id: item.id, name: item.name, quantity: item.quantity })),
             demo_order: true
           });
           localStorage.setItem(SENT_ORDER_KEY, order.demoOrderId);
