@@ -81,7 +81,7 @@
         itemsElement.appendChild(line);
       });
 
-      totalElement.textContent = `Demo subtotal: ₹${order.subtotal}`;
+      totalElement.textContent = `Demo subtotal: ₹${order.subtotal}` + (order.discount ? ` · Offer (${order.discountCode}): −₹${order.discount} · Demo total: ₹${order.total}` : ` · Demo total: ₹${order.total || order.subtotal}`);
     }
   </script>
   
