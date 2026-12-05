@@ -16,7 +16,7 @@ let cart;try{cart=JSON.parse(localStorage.getItem("smartMealCart")||"[]")}catch(
 list.forEach(m=>{const old=cart.find(x=>Number(x.id)===Number(m.id));if(old)old.quantity=Math.min(20,(Number(old.quantity)||0)+1);else cart.push({id:m.id,name:m.name,restaurant:m.restaurant,price:m.price,quantity:1})});
 const sub=list.reduce((s,m)=>s+Number(m.price),0),saving=Math.min(Math.round(sub*.08),100);
 localStorage.setItem("smartMealCart",JSON.stringify(cart));localStorage.setItem("smartMealBundle",JSON.stringify({ids:list.map(m=>Number(m.id)),saving,createdAt:new Date().toISOString()}));
-if(window.gtag)window.gtag("event","bundle_add_to_cart",{send_to:"G-DCXP2SM785",currency:"INR",value:sub-saving,bundle_saving:saving,item_count:3});
+if(window.gtag){window.gtag("event","add_to_cart",{send_to:"G-DCXP2SM785",currency:"INR",value:sub-saving,items_count:3,item_list_name:"Build Your Own Bundle"});window.gtag("event","bundle_add_to_cart",{send_to:"G-DCXP2SM785",currency:"INR",value:sub-saving,bundle_saving:saving,item_count:3});}
 status.textContent="Your three-meal bundle has been added to the demo cart.";location.href="cart.html";});
 if(window.gtag)window.gtag("event","view_promotion",{send_to:"G-DCXP2SM785",promotion_name:"Build Your Own Three-Meal Bundle"});
 preview();
