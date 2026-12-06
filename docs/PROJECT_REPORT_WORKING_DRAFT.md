@@ -28,7 +28,7 @@ The proposed long-term model is a discovery platform with optional restaurant su
 
 ## 4. Marketing and social media
 
-Public Instagram handle: `@smartmeal.discover`. Proposed content includes budget-based meal discovery, cuisine comparisons, prototype demonstrations and transparent fictional-menu examples. The account is a promotion channel; actual reach, interactions and follower metrics must be taken from dated Instagram Insights screenshots/exports. Do not claim campaign effectiveness until real metrics are available.
+Public Instagram handle: `@smartmeal.discover`. Proposed content includes budget-based meal discovery, cuisine comparisons, prototype demonstrations and transparent fictional-menu examples. One supplied post-level Insights snapshot (captured 6 Dec 2026, approximately 20 hours after posting) records 121 views, 77 viewers, 17 likes, 21 comments, 37 shares, 8 profile visits and 0 follows. 96.7% of views were from non-followers. The sum of visible interactions is 75 (calculated). This is one early post snapshot, not account-wide reach or proof of campaign effectiveness.
 
 ## 5. Analytics design
 
@@ -45,7 +45,7 @@ Use actual GA4 exports to report event counts, users, sessions and trends for an
 - **Website analytics:** Actual GA4 export, pending.
 - **Instagram analytics:** Actual account Insights, pending.
 
-The dashboard is hosted at `dashboard.html`. It keeps actual data sections unpopulated until real values are entered. Synthetic revenue and AOV are illustrative computations, not evidence of product-market fit.
+The dashboard is hosted at `dashboard.html`. It now preloads the supplied, dated GA4 and Instagram evidence snapshot while retaining controls for future CSV/manual refreshes. Synthetic revenue and AOV are illustrative computations, not evidence of product-market fit.
 
 ## 7. Proposed analysis and business implications
 
@@ -79,8 +79,8 @@ See `docs/AI_REFLECTION_AND_PROMPT_LOG.md` for actual visible prompts, AI output
 3. Google. (n.d.). *Measure events with Google Analytics*. https://developers.google.com/analytics/devguides/collection/ga4/events
 4. Meta. (n.d.). *Instagram Help Center*. https://help.instagram.com/
 
-**Important:** All academic findings and references must be checked against the final actual exports before submission.
+**Important:** The detailed report-ready analysis is maintained separately in `docs/REPORT_READY_ANALYTICS_ANALYSIS.md`. Final formatting, screenshots, and presentation layout remain subject to the professor's requirements.
 
 ## V2 update — 6 December 2026
 
-The site now uses a premium charcoal-and-champagne responsive design, a 60-item fictional catalogue, illustrative externally hosted cuisine photography, search, favorites stored in the browser, recommendation packs (budget, protein, quick, Sunday), a rule-based meal calculator with transparent simulated AI-style explanations, and a fictional coupon savings calculator. Additional interaction event names include `meal_search`, `recommendation_select`, `favorite_add`, `calculator_use`, and `coupon_apply`. These events are implemented but not yet verified in GA4 Realtime. The dashboard's historical GA4 and Instagram fields still require actual exports; no metrics are invented.
+The site now uses a premium charcoal-and-champagne responsive design, a 60-item fictional catalogue, illustrative externally hosted cuisine photography, search, favorites stored in the browser, recommendation packs (budget, protein, quick, Sunday), a rule-based meal calculator with transparent simulated AI-style explanations, and a fictional coupon savings calculator. Additional interaction event names include `meal_search`, `recommendation_select`, `favorite_add`, `calculator_use`, and `coupon_apply`. These additional events are implemented but were not present in the supplied historical GA4 export; further live testing is required to verify them. The dashboard now contains the supplied historical GA4 and Instagram snapshot.
